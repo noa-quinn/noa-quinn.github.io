@@ -1,0 +1,103 @@
+/* Noa Quinn – Vorab-Seite. Farben und Schriften aus marke/ (freigegeben 30.11.2026). */
+@font-face{font-family:"Manrope";src:url("/schriften/manrope.woff2") format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("/schriften/source-serif-4.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("/schriften/source-serif-4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+
+:root{
+  --papier:#FAF7F0; --tinte:#1E2A44; --text:#1A1A1A; --kupfer:#B4441C; --weiss:#FFFFFF;
+  --linie:rgba(30,42,68,.14); --gedaempft:rgba(26,26,26,.62);
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --breite:1120px; --rand:clamp(20px,4vw,48px);
+}
+*{box-sizing:border-box}
+html{background:var(--papier);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--kupfer);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;transition:color .15s ease}
+a:hover{color:var(--tinte)}
+h1,h2,h3{font-family:var(--serif);font-weight:450;color:var(--tinte);margin:0;letter-spacing:-.005em;text-wrap:balance}
+h1{font-size:clamp(2.25rem,5.2vw,4.25rem);line-height:1.08}
+h2{font-size:clamp(1.75rem,3.2vw,2.5rem);line-height:1.15}
+h3{font-size:1.25rem;line-height:1.3}
+p{margin:0 0 1.1em}
+.huelle{max-width:var(--breite);margin:0 auto;padding:0 var(--rand)}
+.lesen{max-width:66ch}
+.label{font-family:var(--sans);font-weight:700;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--kupfer);margin:0 0 .9rem}
+.weiss .label{color:#E07A52}
+.skip{position:absolute;left:-999px;top:0;background:var(--tinte);color:#fff;padding:.5rem 1rem}
+.skip:focus{left:var(--rand)}
+
+/* Kopf */
+.kopf{padding:28px 0 20px}
+.kopf .huelle{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.wortmarke img{height:26px;width:auto}
+.nav{display:flex;gap:clamp(16px,3vw,36px);margin:0;padding:0;list-style:none}
+.nav a{font-weight:600;font-size:.95rem;color:var(--tinte);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+.nav a:hover{border-bottom-color:var(--tinte)}
+
+/* Auftakt */
+.auftakt{padding:clamp(40px,8vw,112px) 0 clamp(36px,6vw,72px)}
+.auftakt .unter{font-size:clamp(1.125rem,1.6vw,1.375rem);line-height:1.5;max-width:40ch;margin:1.6rem 0 0;color:var(--gedaempft)}
+.band{padding:0}
+.band img{width:100%;aspect-ratio:21/9;object-fit:cover}
+@media (max-width:720px){.band img{aspect-ratio:4/3}}
+
+/* Abschnitte */
+.abschnitt{padding:clamp(56px,9vw,128px) 0}
+.zwei{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,88px);align-items:center}
+.zwei img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.zwei .text p{font-size:clamp(1.0625rem,1.35vw,1.1875rem)}
+.mission{font-family:var(--serif);font-size:clamp(1.25rem,2vw,1.625rem);line-height:1.45;color:var(--tinte);font-weight:400}
+.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(40px,6vw,80px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--linie)}
+.drei h3{margin-bottom:.5rem}
+.drei p{margin:0;color:var(--gedaempft)}
+
+/* Dunkler Abschnitt */
+.dunkel{background:var(--tinte);color:var(--papier)}
+.dunkel h2,.dunkel h3{color:var(--papier)}
+.dunkel a{color:#E07A52}
+.dunkel a:hover{color:var(--papier)}
+.programm{display:grid;grid-template-columns:6fr 5fr;gap:clamp(32px,6vw,88px);align-items:center}
+.programm img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.liste{list-style:none;margin:2rem 0 0;padding:0;border-top:1px solid rgba(250,247,240,.18)}
+.liste li{padding:1.1rem 0;border-bottom:1px solid rgba(250,247,240,.18);display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline}
+.liste b{font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--papier)}
+.liste span{color:rgba(250,247,240,.72)}
+.programm .ausblick{margin-top:1.6rem;color:rgba(250,247,240,.85)}
+
+/* Kontakt */
+.kontakt{text-align:left}
+.kontakt .mail{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.25rem);text-decoration:none;border-bottom:2px solid var(--kupfer);padding-bottom:.1em;word-break:break-all}
+.kontakt .mail:hover{border-bottom-color:var(--tinte)}
+
+/* Fuß */
+.fuss{border-top:1px solid var(--linie);padding:40px 0 48px;font-size:.9rem;color:var(--gedaempft)}
+.fuss .huelle{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.fuss .wortmarke img{height:18px;opacity:.9}
+.fuss ul{list-style:none;margin:0;padding:0;display:flex;gap:24px}
+.fuss a{color:var(--gedaempft)}
+.fuss a:hover{color:var(--tinte)}
+
+/* Textseiten (Impressum, Datenschutz) */
+.seite{padding:clamp(32px,6vw,80px) 0 clamp(56px,9vw,112px)}
+.seite h1{font-size:clamp(2rem,4vw,3rem);margin-bottom:1.5rem}
+.seite h2{font-size:1.5rem;margin:2.4rem 0 .8rem}
+.seite .lesen p,.seite .lesen li{font-size:1.0625rem}
+.seite address{font-style:normal}
+.seite .zurueck{display:inline-block;margin-top:2.5rem;font-weight:600;text-decoration:none;border-bottom:1px solid var(--kupfer)}
+
+@media (max-width:860px){
+  .zwei,.programm{grid-template-columns:1fr}
+  .zwei img{aspect-ratio:3/2;max-height:420px}
+  .programm img{aspect-ratio:4/3;max-height:460px}
+  .programm img{order:-1}
+  .drei{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:520px){
+  .kopf .huelle{flex-direction:column;align-items:flex-start;gap:14px}
+  .wortmarke img{height:22px}
+  .nav{gap:18px}
+  .liste li{grid-template-columns:1fr;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){a{transition:none}}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noaquinn.com/sitemap.xml

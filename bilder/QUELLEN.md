@@ -13,3 +13,10 @@ Ersetzt am 02.12.2026 auf Fabians Wunsch: zuvor `P7o_eXXnXTM` (Efe Kekikciler, S
 Keine der Aufnahmen zeigt ein Gesicht; keine wird als Bild von Noa Quinn ausgegeben (Grundsatz 5).
 
 Logos: `../logo/` aus `marke/logo/` (eigene Marke). Schriften: `../schriften/` (SIL OFL, Lizenztexte daneben).
+
+## Von bauen.py erzeugte Bilder (eigene Arbeit, keine Fotos, keine KI-Bilder)
+| Datei | Motiv auf der Seite | Quelle |
+|---|---|---|
+| `/bilder/signet-papier.svg` | Abschnitt „Die Autorin“ (Startseite) | `04_bau/muster.py` → `signet_papier()`: Verlagszeichen N·Q, Schrift Source Serif 4 als Pfade (SIL OFL) |
+| `/vorlagen/hochzeitsplaner/kachel-*.jpg/.webp` (Hochformat wie Buchcover) und `titel-*.jpg/.webp` (4:3) | Kachel „Hochzeitsplaner-Kit“ auf Startseite und `/vorlagen/`, großes Bild der Produktseite | `bauen.py` → `planer_bild()`, zusammengesetzt aus `daten/projekte/V2/04_bau/grafik/illustration/unser_tag_deckblatt.png` und `kachel_motiv.png` (V2, eigene Vektorarbeit Grafik, Planer-Reihe, Palette Hochzeit) auf Rosé #F4E4E1 wie das Checklisten-Deckblatt; ohne Text, Band oder Siegel (Auflage Art Direction 08.12.2026). Erzeugt 08.12.2026 |
+| `/vorlagen/hochzeitsplaner/bild-1…5-*.jpg/.webp` | Galerie der Produktseite | Etsy-Listingbilder `daten/projekte/V2/06_release/etsy/bilder/01–05` (eigene Arbeit, echte Beispieldatei) |

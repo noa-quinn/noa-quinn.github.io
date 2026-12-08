@@ -1,4 +1,4 @@
-/* Noa Quinn – Vorab-Seite. Farben und Schriften aus marke/ (freigegeben 30.11.2026). */
+/* Noa Quinn – Website. Farben und Schriften aus marke/ (freigegeben 30.11.2026); Reihenfarben aus marke/reihen/stil_verlag.md. Erzeugt von bauen.py. */
 @font-face{font-family:"Manrope";src:url("/schriften/manrope.woff2") format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:"Source Serif 4";src:url("/schriften/source-serif-4.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
 @font-face{font-family:"Source Serif 4";src:url("/schriften/source-serif-4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
@@ -14,7 +14,7 @@
 html{background:var(--papier);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--papier);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
-a{color:var(--kupfer);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;transition:color .15s ease}
+a{color:var(--kupfer);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 a:hover{color:var(--tinte)}
 h1,h2,h3{font-family:var(--serif);font-weight:450;color:var(--tinte);margin:0;letter-spacing:-.005em;text-wrap:balance}
 h1{font-size:clamp(2.25rem,5.2vw,4.25rem);line-height:1.08}
@@ -74,8 +74,10 @@ p{margin:0 0 1.1em}
 /* Fuß */
 .fuss{border-top:1px solid var(--linie);padding:40px 0 48px;font-size:.9rem;color:var(--gedaempft)}
 .fuss .huelle{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
-.fuss .wortmarke img{height:18px;opacity:.9}
-.fuss ul{list-style:none;margin:0;padding:0;display:flex;gap:24px}
+.fuss .wortmarke img{height:18px}
+.fusszeile{margin:0}
+.fuss ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.fuss li{white-space:nowrap}
 .fuss a{color:var(--gedaempft)}
 .fuss a:hover{color:var(--tinte)}
 
@@ -100,4 +102,170 @@ p{margin:0 0 1.1em}
   .nav{gap:18px}
   .liste li{grid-template-columns:1fr;gap:4px}
 }
-@media (prefers-reduced-motion:reduce){a{transition:none}}
+
+/* ===== Stufe 2: Reihen, Bücher, Autorin, NQ Games ===== */
+.fuss .klein{font-size:.8rem}
+.r-rob{--grund:#1B3668;--ton:#3A5C9C;--akzent:#E3A83B;--linie-r:#1B3668}
+.r-alibi{--grund:#2B0F17;--ton:#4A1C27;--akzent:#E9B24C;--linie-r:#6E1F2B}
+.r-knobelblock{--grund:#0E6A60;--ton:#168377;--akzent:#F4C542;--linie-r:#0E6A60}
+.r-lichterzeit{--grund:#143B31;--ton:#1F5446;--akzent:#D8A84A;--linie-r:#143B31}
+
+/* Musterpapier (Auflagen 1–4): ein durchgehendes Feld je Reihe (muster.py), gezeigt werden nur ganze Rasterzellen.
+   round() rastet Breite und Höhe auf Zellen ein, das Schild sitzt auf dem Raster mit einer halben Zelle Luft rundum.
+   Raster je Reihe (--zx, --zy, Zeilen --rt/--rs/--rb, Feldbreite --fb) und Bilddatei hängt bauen.py unten an. */
+.feldband{background:var(--grund)}
+.feld{position:relative;background:var(--grund)}
+.feld::before{content:"";position:absolute;top:0;height:100%;background-repeat:no-repeat;
+  --wg:min(round(down,100%,var(--zx)),var(--fb));
+  width:var(--wg);left:calc((100% - var(--wg))/2);
+  background-position:0 calc(var(--r0,0) * var(--zy) * -1)}
+.feld.oben{height:calc(var(--rt) * var(--zy));--r0:0}
+.feld.unten{height:calc(var(--rb) * var(--zy));--r0:calc(var(--rt) + var(--rs))}
+.schildzeile{position:relative;
+  --wg:min(round(down,100%,var(--zx)),var(--fb));
+  --x0:calc((100% - var(--wg))/2);
+  --k:max(0px,round(nearest,calc(max(0px,(100% - var(--breite))/2) + var(--rand) - var(--zx)/2 - var(--x0)),var(--zx)));
+  --ww:round(down,min(40rem + var(--zx),var(--wg) - var(--k)),var(--zx))}
+.schildrahmen{position:relative;z-index:1;margin-left:calc(var(--x0) + var(--k));width:var(--ww);padding:calc(var(--zy)/2) calc(var(--zx)/2)}
+.feld.seite{position:absolute;top:0;bottom:0;left:calc(var(--x0) + var(--k) + var(--ww));right:var(--x0);--r0:var(--rt)}
+.feld.links{position:absolute;top:0;bottom:0;left:var(--x0);width:var(--k)}
+.feld.seite::before,.feld.links::before{left:0;width:round(down,100%,var(--zx));height:min(round(down,100%,var(--zy)),calc(var(--rs) * var(--zy)))}
+.feld.links::before{background-position:calc((var(--sp) - 18) * var(--zx) * -1) calc(var(--rt) * var(--zy) * -1)}
+.karte .feld{height:112px;--r0:calc(var(--rt) + var(--rs))}
+.karte .feld::before{height:round(down,100%,var(--zy));top:calc((100% - round(down,100%,var(--zy)))/2)}
+
+/* Programm: Reihenkarten */
+.programm-kopf{max-width:46rem}
+.programm-kopf h2{margin-bottom:1rem}
+.programm-kopf p{color:rgba(250,247,240,.85);font-size:clamp(1.0625rem,1.35vw,1.1875rem)}
+.karten{list-style:none;margin:clamp(32px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2.4vw,28px)}
+.karte{background:var(--papier);display:flex;flex-direction:column}
+.karte .inhalt{padding:22px 22px 24px;border:1px solid var(--linie-r);border-top:0;flex:1;display:flex;flex-direction:column}
+.karte .label{color:var(--kupfer)}
+.karte h3{color:var(--tinte);font-size:1.4rem;margin-bottom:.5rem}
+.karte p{color:var(--text);margin:0 0 1.1rem;font-size:1rem}
+.dunkel .karte a{color:var(--tinte)}
+.karte a.mehr{margin-top:auto;font-weight:600;color:var(--tinte);text-decoration:none;border-bottom:1px solid var(--kupfer);align-self:flex-start}
+.karte a.mehr:hover{color:var(--kupfer)}
+
+/* Autorin auf der Startseite */
+.autorin-start{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,88px);align-items:center}
+.autorin-start img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.weiter{display:inline-block;margin-top:.6rem;font-weight:600;text-decoration:none;border-bottom:1px solid var(--kupfer)}
+
+/* Reihenseite: Musterpapier mit Titelschild */
+.schild{background:var(--papier);max-width:40rem;padding:clamp(24px,4vw,44px);outline:1px solid var(--linie-r);outline-offset:-10px}
+.schild .label{margin-bottom:.6rem;color:var(--tinte)}
+.schild h1{color:var(--tinte);font-size:clamp(2.25rem,5vw,3.75rem)}
+.schild .zeile{font-family:var(--serif);font-style:italic;font-size:clamp(1.125rem,1.8vw,1.375rem);color:var(--tinte);margin:.8rem 0 0}
+.schild .strich{display:block;width:44px;height:2px;background:var(--kupfer);margin:1rem 0 0}
+.reihe-text{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,88px)}
+.reihe-text h2{font-size:1.5rem;margin:0 0 .8rem}
+.reihe-text .mission,.reihe-text .block p{max-width:36rem}
+.reihe-text .block+.block{margin-top:2.2rem}
+.punkte{margin:0;padding:0;list-style:none;border-top:1px solid var(--linie)}
+.punkte li{padding:.75rem 0 .75rem 1.4rem;border-bottom:1px solid var(--linie);position:relative}
+.punkte li::before{content:"";position:absolute;left:0;top:1.35rem;width:.55rem;height:.55rem;background:var(--akzent,var(--kupfer))}
+.baende{margin-top:clamp(40px,6vw,72px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--linie)}
+.baende h2{font-size:1.5rem;margin-bottom:1rem}
+.band-liste{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:28px}
+.band-liste a{text-decoration:none;color:var(--tinte)}
+.band-liste img{width:100%;height:auto;border:1px solid var(--linie)}
+.band-liste .t{display:block;font-family:var(--serif);font-size:1.15rem;margin-top:.7rem;line-height:1.3}
+.band-liste .n{display:block;font-size:.85rem;color:var(--gedaempft)}
+.hinweis-leer{color:var(--gedaempft)}
+
+/* Buchseite */
+.buch{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,88px);align-items:start}
+.buch .cover img{width:100%;height:auto;border:1px solid var(--linie)}
+.buch .vorzeile{display:block;font-style:italic;font-weight:400;font-size:.6em;color:var(--linie-r)}
+.buch .unter{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--tinte);margin:.8rem 0 1.4rem}
+.eckdaten{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1.4rem;margin:1.6rem 0;padding:1rem 0;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie)}
+.eckdaten dt{font-weight:700;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gedaempft);padding-top:.2rem}
+.eckdaten dd{margin:0}
+.knopf{display:inline-block;background:var(--tinte);color:var(--papier);text-decoration:none;font-weight:700;padding:.85rem 1.5rem}
+.knopf:hover{background:var(--kupfer);color:var(--papier)}
+.knopf.aus{background:rgba(30,42,68,.35);cursor:not-allowed}
+.kaufhinweis{font-size:.9rem;color:var(--gedaempft);margin-top:.8rem}
+.musterhinweis{background:var(--akzent,#E9B24C);color:var(--tinte);font-weight:700;padding:.9rem var(--rand);text-align:center}
+.musterhinweis span{font-weight:400}
+.marke-muster{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--tinte);color:var(--papier);padding:.15rem .5rem;margin-left:.4rem;vertical-align:middle}
+.band-liste .marke-muster{display:table;margin:.35rem 0 0}
+
+/* NQ Games */
+.spiele{list-style:none;margin:1rem 0 0;padding:0;border-top:1px solid var(--linie)}
+.spiele li{padding:.9rem 0;border-bottom:1px solid var(--linie)}
+.spiele b{font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--tinte);margin-right:.8rem}
+.in-kuerze{color:var(--gedaempft);font-size:.95rem}
+
+@media (max-width:1000px){.karten{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){
+  .autorin-start,.reihe-text,.buch{grid-template-columns:1fr}
+  .autorin-start img{max-height:420px}
+  .buch .cover{max-width:340px}
+}
+@media (max-width:520px){
+  .karten{grid-template-columns:1fr}
+  .karte .feld{height:96px}
+  .schild{outline-offset:-7px}
+}
+
+/* Etiketten überall gleich groß (Auflage 7); :not(#_) schlägt Regeln wie .seite .lesen p */
+p.label:not(#_){font-size:.75rem}
+
+/* Kauf-Knöpfe, Platzhalter ohne Link (Vorschau) */
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px}
+.knopf.platzhalter{background:transparent;color:var(--tinte);border:2px dashed var(--kupfer);padding:calc(.85rem - 2px) calc(1.5rem - 2px);cursor:not-allowed}
+.knopf.platzhalter:hover{background:transparent;color:var(--tinte)}
+.knopf .folgt{display:inline-block;margin-left:.6rem;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--kupfer);color:#fff;padding:.1rem .45rem;vertical-align:.1em}
+.kaufhinweis.vorschau{color:var(--kupfer)}
+.seite h2.klein{font-size:1.25rem;margin:1.8rem 0 .6rem}
+
+/* Neu im Programm, Vorlagen-Übersicht */
+.neu{padding-bottom:0}
+.neu-liste{list-style:none;margin:clamp(24px,4vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:clamp(20px,3vw,36px)}
+.neu-liste.breit{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.neu-liste a{display:block;text-decoration:none;color:var(--tinte)}
+.neu-liste .bild{display:block;aspect-ratio:4/3;background:#F1ECE1;padding:16px}
+.neu-liste .bild picture{display:block;height:100%}
+.neu-liste .bild img{width:100%;height:100%;object-fit:contain}
+.neu-liste .art{display:block;font-weight:700;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--kupfer);margin-top:.9rem}
+.neu-liste .t{display:block;font-family:var(--serif);font-size:1.3rem;line-height:1.3;margin-top:.3rem}
+.neu-liste .n{display:block;font-size:.95rem;color:var(--gedaempft)}
+.neu-liste a:hover .t{color:var(--kupfer)}
+
+/* Vorlagenseite */
+.vorlage{display:grid;grid-template-columns:6fr 5fr;gap:clamp(32px,6vw,88px);align-items:start}
+.vorlage .bilder img{width:100%;height:auto;border:1px solid var(--linie)}
+.vorlage .unter{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--tinte);margin:.8rem 0 1.4rem}
+.vorlage-mehr{margin-top:clamp(40px,6vw,72px);padding-top:clamp(12px,2vw,24px);border-top:1px solid var(--linie)}
+.galerie{list-style:none;margin:clamp(32px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px)}
+.galerie img{width:100%;height:auto;border:1px solid var(--linie)}
+
+/* Newsletter (N1 recht_marketing 1a, NK-1/NK-2) */
+.newsletter{margin-top:2.6rem;max-width:40rem}
+.newsletter .kaufhinweis{margin-top:1rem}
+
+/* NQ Games: Logo B statt Wortmarke */
+.wortmarke.nq img{height:48px;width:auto;margin:-8px 0}
+.fuss .wortmarke.nq img{height:36px;margin:-6px 0}
+.geltung{padding:.8rem 1rem;border-left:3px solid var(--tinte);background:#F1ECE1}
+
+@media (max-width:860px){
+  .vorlage{grid-template-columns:1fr}
+  .galerie{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){
+  .galerie{grid-template-columns:1fr}
+  .wortmarke.nq img{height:42px}
+}
+
+/* ===== Raster des Musterpapiers je Reihe (erzeugt von bauen.py aus muster.py) ===== */
+.r-rob{--zx:36px;--zy:36px;--rt:2;--rs:9;--rb:3;--sp:64;--fb:2304px}
+.r-rob .feld::before{background-image:url("/muster/kopfrunde.svg")}
+.r-alibi{--zx:40px;--zy:56px;--rt:1;--rs:6;--rb:2;--sp:58;--fb:2320px}
+.r-alibi .feld::before{background-image:url("/muster/mitternachtsfaelle.svg")}
+.r-knobelblock{--zx:48px;--zy:48px;--rt:1;--rs:7;--rb:2;--sp:48;--fb:2304px}
+.r-knobelblock .feld::before{background-image:url("/muster/fuchsbau.svg")}
+.r-lichterzeit{--zx:56px;--zy:56px;--rt:1;--rs:6;--rb:2;--sp:42;--fb:2352px}
+.r-lichterzeit .feld::before{background-image:url("/muster/lichterzeit.svg")}

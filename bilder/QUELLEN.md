@@ -20,3 +20,9 @@ Logos: `../logo/` aus `marke/logo/` (eigene Marke). Schriften: `../schriften/` (
 | `/bilder/signet-papier.svg` | Abschnitt „Die Autorin“ (Startseite) | `04_bau/muster.py` → `signet_papier()`: Verlagszeichen N·Q, Schrift Source Serif 4 als Pfade (SIL OFL) |
 | `/vorlagen/hochzeitsplaner/kachel-*.jpg/.webp` (Hochformat wie Buchcover) und `titel-*.jpg/.webp` (4:3) | Kachel „Hochzeitsplaner-Kit“ auf Startseite und `/vorlagen/`, großes Bild der Produktseite | `bauen.py` → `planer_bild()`, zusammengesetzt aus `daten/projekte/V2/04_bau/grafik/illustration/unser_tag_deckblatt.png` und `kachel_motiv.png` (V2, eigene Vektorarbeit Grafik, Planer-Reihe, Palette Hochzeit) auf Rosé #F4E4E1 wie das Checklisten-Deckblatt; ohne Text, Band oder Siegel (Auflage Art Direction 08.12.2026). Erzeugt 08.12.2026 |
 | `/vorlagen/hochzeitsplaner/bild-1…5-*.jpg/.webp` | Galerie der Produktseite | Etsy-Listingbilder `daten/projekte/V2/06_release/etsy/bilder/01–05` (eigene Arbeit, echte Beispieldatei) |
+
+## Spiele (NQ Games, ergänzt 12.12.2026)
+| Datei | Motiv auf der Seite | Quelle |
+|---|---|---|
+| `google-play-de.png` | Badge „Jetzt bei Google Play“ auf `/nq-games/` und `/metrum/`, verlinkt direkt auf den Store-Eintrag | Offizielles Badge von Google, unverändert: https://play.google.com/intl/de/badges/static/images/badges/de_badge_web_generic.png (abgerufen 12.12.2026). Nutzung nach den Badge-Richtlinien von Google (https://partnermarketinghub.withgoogle.com/brands/google-play/visual-identity/badge-guidelines/); Markenhinweis „Google Play und das Google Play-Logo sind Marken von Google LLC.“ steht auf beiden Seiten |
+| `metrum-icon-256.png`, `metrum-icon-512.png` | App-Symbol auf `/metrum/` | Eigenes App-Symbol von Metrum (S1, `06_release/screenshots/googleplay/icon_512.png`) |

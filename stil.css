@@ -257,6 +257,20 @@ p.label:not(#_){font-size:.75rem}
   .wortmarke.nq img{height:42px}
 }
 
+/* ===== Spiele: Store-Badges (K1, 12.12.2026) ===== */
+.stores{display:inline-flex;flex-wrap:wrap;gap:.6rem;vertical-align:middle;margin-right:.8rem}
+.store-badge{display:inline-block;line-height:0}
+.store-badge img{height:52px;width:auto}
+.spiele li{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 0}
+.spiele b a{color:inherit;text-decoration:none}
+.spiele b a:hover{text-decoration:underline}
+.spielkopf{display:flex;align-items:center;gap:1.2rem;margin:.4rem 0 1rem}
+.spielkopf h1{margin:0}
+.spiel-icon{width:96px;height:96px;border-radius:22%;flex:none}
+.spiel-stores{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 0;margin:1.4rem 0}
+.spiel-stores .store-badge img{height:60px}
+.marken-hinweis{color:var(--gedaempft);font-size:.8rem;margin-top:1.6rem}
+
 /* ===== Raster des Musterpapiers je Reihe (erzeugt von bauen.py aus muster.py) ===== */
 .r-rob{--zx:36px;--zy:36px;--rt:2;--rs:9;--rb:3;--sp:64;--fb:2304px}
 .r-rob .feld::before{background-image:url("/muster/kopfrunde.svg")}

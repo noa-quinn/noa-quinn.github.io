@@ -28,3 +28,6 @@ Logos: `../logo/` aus `marke/logo/` (eigene Marke). Schriften: `../schriften/` (
 |---|---|---|
 | `google-play-de.png` | Badge „Jetzt bei Google Play“ auf `/nq-games/` und `/metrum/`, verlinkt direkt auf den Store-Eintrag | Offizielles Badge von Google, unverändert: https://play.google.com/intl/de/badges/static/images/badges/de_badge_web_generic.png (abgerufen 12.12.2026). Nutzung nach den Badge-Richtlinien von Google (https://partnermarketinghub.withgoogle.com/brands/google-play/visual-identity/badge-guidelines/); Markenhinweis „Google Play und das Google Play-Logo sind Marken von Google LLC.“ steht auf beiden Seiten |
 | `metrum-icon-256.png`, `metrum-icon-512.png` | App-Symbol auf `/metrum/` | Eigenes App-Symbol von Metrum (S1, `06_release/screenshots/googleplay/icon_512.png`) |
+
+## Gratis-Bereich (19.12.2026)
+- `/gratis/<slug>/vorschau-{400,800}.{jpg,webp}`: Bild der ersten PDF-Seite, gerendert von `gratis.py` (PyMuPDF) aus dem eigenen PDF in `04_bau/gratis/`; Inhalt eigene Gestaltung (Rätsel aus `gemeinsam/raetsel/` mit festen Seeds, Texte Verlag, Schriften Manrope und Atkinson Hyperlegible, SIL OFL, `marke/schriften/`). Keine Fremdbilder, keine KI-Bilder.

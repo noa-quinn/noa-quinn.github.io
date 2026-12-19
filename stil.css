@@ -271,6 +271,18 @@ p.label:not(#_){font-size:.75rem}
 .spiel-stores .store-badge img{height:60px}
 .marken-hinweis{color:var(--gedaempft);font-size:.8rem;margin-top:1.6rem}
 
+/* ===== Gratis zum Ausdrucken (19.12.2026) ===== */
+.gratis-teaser{padding-top:0}
+.gratis-text{max-width:60ch;margin:1rem 0 0}
+.gratis-blatt .punkte{margin:1.4rem 0}
+.gratis-blatt .bilder a{display:block}
+.gratis-blatt .bilder img{max-width:520px}
+.produkt-kasten{margin-top:2rem;padding:1.4rem 1.5rem;background:#F1ECE1;border-left:4px solid var(--kupfer)}
+.produkt-kasten .label{margin:0 0 .3rem}
+.produkt-kasten .t{font-family:var(--serif);font-size:1.3rem;margin:0 0 .5rem}
+.produkt-kasten p{margin:0 0 1rem}
+.gratis-newsletter{margin-top:clamp(40px,6vw,72px)}
+
 /* ===== Raster des Musterpapiers je Reihe (erzeugt von bauen.py aus muster.py) ===== */
 .r-rob{--zx:36px;--zy:36px;--rt:2;--rs:9;--rb:3;--sp:64;--fb:2304px}
 .r-rob .feld::before{background-image:url("/muster/kopfrunde.svg")}

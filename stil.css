@@ -283,6 +283,59 @@ p.label:not(#_){font-size:.75rem}
 .produkt-kasten p{margin:0 0 1rem}
 .gratis-newsletter{margin-top:clamp(40px,6vw,72px)}
 
+/* ===== Ratgeber (19.12.2026, N1 D3) ===== */
+.nav{flex-wrap:wrap;row-gap:6px}
+.ratgeber-liste{list-style:none;margin:clamp(24px,4vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:clamp(16px,2.5vw,28px)}
+.ratgeber-liste a{display:flex;flex-direction:column;height:100%;padding:1.3rem 1.4rem 1.2rem;background:#F1ECE1;border-top:3px solid var(--kupfer);text-decoration:none;color:var(--text)}
+.ratgeber-liste .t{font-family:var(--serif);font-size:1.3rem;line-height:1.3;color:var(--tinte)}
+.ratgeber-liste .n{display:block;margin-top:.5rem;font-size:.95rem;color:var(--gedaempft);flex:1}
+.ratgeber-liste .mehr{margin-top:1rem;font-weight:700;font-size:.85rem;color:var(--kupfer)}
+.ratgeber-liste a:hover .t{color:var(--kupfer)}
+.brotkrumen ol{list-style:none;margin:0 0 1.2rem;padding:0;display:flex;flex-wrap:wrap;font-size:.85rem;font-weight:600}
+.brotkrumen li+li::before{content:"/";margin:0 .5rem;color:var(--gedaempft)}
+.brotkrumen a{color:var(--gedaempft);text-decoration:none}
+.brotkrumen a:hover{color:var(--kupfer)}
+.seite .artikel h1{margin-bottom:.6rem;overflow-wrap:break-word;hyphens:auto}
+.artikel{overflow-wrap:break-word}
+.artikel h2{hyphens:auto}
+.tabelle table{overflow-wrap:normal}
+.stand{font-size:.9rem;color:var(--gedaempft);margin-bottom:1.8rem}
+.artikel .mission{font-size:clamp(1.2rem,1.8vw,1.45rem)}
+.verzeichnis{margin:2rem 0 1rem;padding:1.2rem 1.4rem;border:1px solid var(--linie)}
+.verzeichnis .label{margin-bottom:.4rem}
+.verzeichnis ol{margin:0;padding-left:1.3rem}
+.verzeichnis li{padding:.15rem 0}
+.abschnitt-text{scroll-margin-top:1.5rem}
+.abschnitt-text h2{scroll-margin-top:1.5rem}
+.schritte{margin:1rem 0 1.2rem;padding-left:1.6rem}
+.schritte li{padding:.3rem 0}
+.schritte li::marker{font-weight:700;color:var(--kupfer)}
+.tabelle{overflow-x:auto;max-width:100%;margin:1.2rem 0 .6rem;border:1px solid var(--linie)}
+.tabelle:focus{outline:2px solid var(--kupfer);outline-offset:2px}
+.tabelle table{border-collapse:collapse;min-width:100%;font-size:.95rem}
+.tabelle caption{text-align:left;font-weight:700;font-size:.85rem;padding:.7rem .9rem;color:var(--tinte)}
+.tabelle th,.tabelle td{text-align:left;vertical-align:top;padding:.55rem .9rem;border-top:1px solid var(--linie)}
+.tabelle thead th{background:#F1ECE1;font-weight:700;white-space:nowrap}
+.tabelle tbody th{font-weight:600;color:var(--tinte)}
+.tabelle td,.tabelle tbody th{min-width:9rem}
+.tabelle-hinweis{font-size:.9rem;color:var(--gedaempft)}
+.gratis-kasten{display:grid;grid-template-columns:140px 1fr;gap:1.2rem;align-items:start;margin-top:1.4rem;padding:1.4rem 1.5rem;border:1px solid var(--linie)}
+.gratis-kasten .bild img{width:100%;height:auto;border:1px solid var(--linie)}
+.gratis-kasten .label{margin:0 0 .3rem}
+.gratis-kasten .t{font-family:var(--serif);font-size:1.3rem;margin:0 0 .5rem;color:var(--tinte)}
+.gratis-kasten p{margin:0 0 1rem}
+.weiterlesen{margin-top:clamp(40px,6vw,72px)}
+.quellen{margin-top:clamp(40px,6vw,72px);padding-top:1.2rem;border-top:1px solid var(--linie)}
+.seite .quellen h2{font-size:1.2rem;margin-top:0}
+.quellen ol{padding-left:1.3rem;margin:0}
+.seite .quellen li{font-size:.9rem;padding:.2rem 0;overflow-wrap:anywhere}
+.abgerufen{color:var(--gedaempft)}
+.ratgeber-hinweis{margin-top:1.2rem;font-size:.95rem}
+@media (max-width:520px){
+  .gratis-kasten{grid-template-columns:1fr}
+  .gratis-kasten .bild{max-width:160px}
+}
+
 /* ===== Raster des Musterpapiers je Reihe (erzeugt von bauen.py aus muster.py) ===== */
 .r-rob{--zx:36px;--zy:36px;--rt:2;--rs:9;--rb:3;--sp:64;--fb:2304px}
 .r-rob .feld::before{background-image:url("/muster/kopfrunde.svg")}

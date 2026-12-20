@@ -339,6 +339,17 @@ p.label:not(#_){font-size:.75rem}
   .gratis-kasten .bild{max-width:160px}
 }
 
+/* ===== Abnahme Art Direction Gratis/Ratgeber (20.12.2026, A5–A7) ===== */
+.seite .lesen p.mission{font-size:clamp(1.2rem,1.8vw,1.45rem)}
+.tabelle .zahl{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.nur-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:600px){
+  .tabelle table{font-size:.9rem}
+  .tabelle thead th{white-space:normal}
+  .tabelle td,.tabelle tbody th{min-width:0}
+  .tabelle th,.tabelle td{padding:.5rem .6rem}
+}
+
 /* ===== Raster des Musterpapiers je Reihe (erzeugt von bauen.py aus muster.py) ===== */
 .r-rob{--zx:36px;--zy:36px;--rt:2;--rs:9;--rb:3;--sp:64;--fb:2304px}
 .r-rob .feld::before{background-image:url("/muster/kopfrunde.svg")}

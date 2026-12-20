@@ -269,6 +269,9 @@ p.label:not(#_){font-size:.75rem}
 .spiel-icon{width:96px;height:96px;border-radius:22%;flex:none}
 .spiel-stores{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 0;margin:1.4rem 0}
 .spiel-stores .store-badge img{height:60px}
+/* App-Store-Badge ohne Innenrand: Höhe = sichtbare Höhe des Google-Badges (dessen PNG hat Rand) */
+.store-badge.apple img{height:38px;margin:7px 0}
+.spiel-stores .store-badge.apple img{height:44px;margin:8px 0}
 .marken-hinweis{color:var(--gedaempft);font-size:.8rem;margin-top:1.6rem}
 
 /* ===== Gratis zum Ausdrucken (19.12.2026) ===== */

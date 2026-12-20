@@ -27,6 +27,7 @@ Logos: `../logo/` aus `marke/logo/` (eigene Marke). Schriften: `../schriften/` (
 | Datei | Motiv auf der Seite | Quelle |
 |---|---|---|
 | `google-play-de.png` | Badge „Jetzt bei Google Play“ auf `/nq-games/` und `/metrum/`, verlinkt direkt auf den Store-Eintrag | Offizielles Badge von Google, unverändert: https://play.google.com/intl/de/badges/static/images/badges/de_badge_web_generic.png (abgerufen 12.12.2026). Nutzung nach den Badge-Richtlinien von Google (https://partnermarketinghub.withgoogle.com/brands/google-play/visual-identity/badge-guidelines/); Markenhinweis „Google Play und das Google Play-Logo sind Marken von Google LLC.“ steht auf beiden Seiten |
+| `app-store-de.svg` | Badge „Laden im App Store“ auf `/nq-games/` und `/metrum/`, verlinkt direkt auf https://apps.apple.com/app/id6844934649 | Offizielles deutsches Badge von Apple (schwarz, de-de), unverändert: https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/de-de (abgerufen 20.12.2026). Nutzung nach den App-Store-Marketing-Richtlinien von Apple (https://developer.apple.com/app-store/marketing/guidelines/): nicht kleiner als andere Store-Badges (CSS: sichtbar gleich hoch wie das Google-Badge), Markenhinweis „Apple, das Apple-Logo und App Store sind Marken der Apple Inc., die in den USA und weiteren Ländern eingetragen sind.“ steht auf beiden Seiten |
 | `metrum-icon-256.png`, `metrum-icon-512.png` | App-Symbol auf `/metrum/` | Eigenes App-Symbol von Metrum (S1, `06_release/screenshots/googleplay/icon_512.png`) |
 
 ## Gratis-Bereich (19.12.2026)

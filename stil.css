@@ -350,6 +350,23 @@ p.label:not(#_){font-size:.75rem}
   .tabelle th,.tabelle td{padding:.5rem .6rem}
 }
 
+/* ===== Hinweise Art Direction H1–H3 (20.12.2026) ===== */
+.nav a[aria-current="page"]{border-bottom-color:var(--kupfer)}
+@media (max-width:520px){
+  .nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;column-gap:22px;row-gap:8px}
+}
+.seite .artikel h1{hyphens:manual}
+.gratis-liste.spalten-1{grid-template-columns:minmax(0,420px)}
+.gratis-liste.spalten-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gratis-liste.spalten-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gratis-liste.spalten-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:860px){
+  .gratis-liste.spalten-3,.gratis-liste.spalten-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:520px){
+  .gratis-liste[class*="spalten-"]{grid-template-columns:1fr}
+}
+
 /* ===== Raster des Musterpapiers je Reihe (erzeugt von bauen.py aus muster.py) ===== */
 .r-rob{--zx:36px;--zy:36px;--rt:2;--rs:9;--rb:3;--sp:64;--fb:2304px}
 .r-rob .feld::before{background-image:url("/muster/kopfrunde.svg")}

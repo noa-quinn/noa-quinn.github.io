@@ -342,6 +342,7 @@ p.label:not(#_){font-size:.75rem}
 /* ===== Abnahme Art Direction Gratis/Ratgeber (20.12.2026, A5–A7) ===== */
 .seite .lesen p.mission{font-size:clamp(1.2rem,1.8vw,1.45rem)}
 .tabelle .zahl{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tabelle td.zahl{min-width:0}
 .nur-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media (max-width:600px){
   .tabelle table{font-size:.9rem}

@@ -121,10 +121,17 @@
         </div>
       </article>
       <div class="lesen gratis-newsletter">
-      <div class="newsletter" id="newsletter">
-        <a class="knopf" href="mailto:hello@noaquinn.com?subject=Newsletter%20abonnieren&amp;body=Ja%2C%20ich%20m%C3%B6chte%20den%20Newsletter%20des%20Verlags%20Noa%20Quinn%20%28Scaling%20Partners%20UG%29%20zu%20neuen%20B%C3%BCchern%20und%20Reihen%20per%20E-Mail%20erhalten.%20Ich%20bin%20mindestens%2016%20Jahre%20alt.%20Die%20Einwilligung%20kann%20ich%20jederzeit%20widerrufen%2C%20z.%20B.%20mit%20einer%20kurzen%20Antwort%20%E2%80%9EAbmelden%E2%80%9C.">Newsletter abonnieren</a>
-        <p class="kaufhinweis">Etwa einmal im Monat schreiben wir über neue Bücher und Reihen von Noa Quinn. Ein Klick öffnet Ihr Mailprogramm mit einer vorbereiteten Nachricht an hello@noaquinn.com; mit dem Absenden melden Sie sich an. Abmelden können Sie sich jederzeit mit einer kurzen Antwort „Abmelden“. Ab 16 Jahren. Mehr dazu in unserer <a href="/datenschutz/#newsletter">Datenschutzerklärung</a>.</p>
-      </div>
+      <form class="newsletter" id="newsletter" method="post" action="https://script.google.com/macros/s/AKfycbyYisofO7qoptpseNJ5Z-_ctjF25RN_ZPpL53Q4ZhGhKvcqRd8Nqgpb-NNXYw3yNm1_7g/exec">
+        <p class="kaufhinweis">Etwa einmal im Monat Post vom Verlag: neue Bücher, Reihen und kostenlose Blätter zum Ausdrucken.</p>
+        <input type="hidden" name="aktion" value="anmelden">
+        <p class="nl-leer" aria-hidden="true"><label>Bitte leer lassen <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+        <label class="nl-label" for="nl-email">Ihre E-Mail-Adresse</label>
+        <input class="nl-email" id="nl-email" type="email" name="email" required maxlength="254" autocomplete="email">
+        <label class="nl-ja"><input type="checkbox" name="einwilligung" value="ja" required> <span>Ja, ich möchte den Newsletter des Verlags Noa Quinn (Scaling Partners UG (haftungsbeschränkt)) per E-Mail erhalten – etwa einmal im Monat, mit Neuigkeiten zu Büchern, Reihen, Vorlagen und Spielen und mit kostenlosen Blättern zum Ausdrucken. Ich bin mindestens 16 Jahre alt. Die Einwilligung kann ich jederzeit widerrufen, zum Beispiel über den Abmeldelink in jeder Ausgabe.</span></label>
+        <button class="knopf" type="submit">Newsletter abonnieren</button>
+        <p class="kaufhinweis">Nach dem Absenden erhalten Sie eine E-Mail, in der Sie die Anmeldung bestätigen. Das Formular übermittelt Ihre Adresse an unser Google-Workspace-Konto. Mehr dazu in unserer <a href="/datenschutz/#newsletter">Datenschutzerklärung</a>.</p>
+      </form>
+      <script src="/newsletter.js" defer></script>
 
       </div>
       <section class="weiterlesen" aria-labelledby="weiterlesen">

@@ -105,6 +105,8 @@ p{margin:0 0 1.1em}
 
 /* ===== Stufe 2: Reihen, Bücher, Autorin, NQ Games ===== */
 .fuss .klein{font-size:.8rem}
+.fuss .profile{flex-basis:100%;font-size:.85rem}
+.englisch{margin-top:clamp(40px,6vw,64px);padding-top:clamp(24px,4vw,40px);border-top:1px solid var(--linie)}
 .r-rob{--grund:#1B3668;--ton:#3A5C9C;--akzent:#E3A83B;--linie-r:#1B3668}
 .r-alibi{--grund:#2B0F17;--ton:#4A1C27;--akzent:#E9B24C;--linie-r:#6E1F2B}
 .r-knobelblock{--grund:#0E6A60;--ton:#168377;--akzent:#F4C542;--linie-r:#0E6A60}

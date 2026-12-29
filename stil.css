@@ -382,6 +382,10 @@ button.knopf{font-family:inherit;font-size:inherit;line-height:inherit;border:0;
   .gratis-liste[class*="spalten-"]{grid-template-columns:1fr}
 }
 
+/* ===== Gratis-Übersicht in Gruppen (Art Direction, 29.12.2026) ===== */
+.seite h2.gratis-gruppe{font-family:var(--sans);font-weight:700;font-size:.75rem;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--kupfer);margin:clamp(40px,5vw,64px) 0 0}
+.seite h2.gratis-gruppe + .gratis-liste{margin-top:1rem}
+
 /* ===== Raster des Musterpapiers je Reihe (erzeugt von bauen.py aus muster.py) ===== */
 .r-rob{--zx:36px;--zy:36px;--rt:2;--rs:9;--rb:3;--sp:64;--fb:2304px}
 .r-rob .feld::before{background-image:url("/muster/kopfrunde.svg")}

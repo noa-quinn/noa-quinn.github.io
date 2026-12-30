@@ -294,6 +294,15 @@ button.knopf{font-family:inherit;font-size:inherit;line-height:inherit;border:0;
 .gratis-blatt .punkte{margin:1.4rem 0}
 .gratis-blatt .bilder a{display:block}
 .gratis-blatt .bilder img{max-width:520px}
+.gratis-mehr{margin-top:3rem}
+.gratis-mehr h2{margin-top:2.2rem}
+.gratis-mehr h3{font-size:1.1rem;margin:1.4rem 0 .3rem}
+.gratis-seiten{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.4rem}
+.gratis-seiten figure{margin:0}
+.gratis-seiten img{width:100%;height:auto;border:1px solid var(--linie)}
+.gratis-seiten figcaption{margin-top:.6rem;font-size:.95rem}
+.gratis-seiten figcaption .label{display:block;margin:0 0 .15rem}
+.gratis-seiten figcaption strong{display:block}
 .produkt-kasten{margin-top:2rem;padding:1.4rem 1.5rem;background:#F1ECE1;border-left:4px solid var(--kupfer)}
 .produkt-kasten .label{margin:0 0 .3rem}
 .produkt-kasten .t{font-family:var(--serif);font-size:1.3rem;margin:0 0 .5rem}

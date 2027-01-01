@@ -296,7 +296,7 @@ button.knopf{font-family:inherit;font-size:inherit;line-height:inherit;border:0;
 .gratis-blatt .bilder img{max-width:520px}
 .gratis-mehr{margin-top:3rem}
 .gratis-mehr h2{margin-top:2.2rem}
-.gratis-mehr h3{font-size:1.1rem;margin:1.4rem 0 .3rem}
+.gratis-mehr h3,.vorlage-fragen h3{font-size:1.1rem;margin:1.4rem 0 .3rem}
 .gratis-seiten{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.4rem}
 .gratis-seiten figure{margin:0}
 .gratis-seiten img{width:100%;height:auto;border:1px solid var(--linie)}
